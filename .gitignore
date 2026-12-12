@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.DS_Store
+.vscode/
+.idea/
+# Keep the supplied workbook out of Git by default; remove this line only
+# after confirming you are allowed to redistribute the dataset.
+data/*.xlsx
+data/*.csv
+!data/README.md
